@@ -70,3 +70,5 @@ Once all syntax issues were resolved and the added code for the operation clean 
 The pull request caused GitHub Secrets to use my AWS credentials to provide access to the AWS CLI to validate the CloudFormation template and deploy the stack and the test bucket. <br />
 GitHub Actions comments on the pull request with the result. I then verified the CloudFormation stack and S3 bucket had been created in AWS console. <br />
 Once verified I merged the pull request in GitHub which triggered the clean up workflow to delete the test S3 bucket and CloudFormation stack.
+
+**Write-up:** https://medium.com/@rwstokes3/git-push-pull-to-trigger-aws-workflows-98e5d99ba0e6
